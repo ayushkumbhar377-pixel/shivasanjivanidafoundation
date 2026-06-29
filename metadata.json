@@ -1,0 +1,6 @@
+{
+  "name": "Shivsanjivani Dnyan Foundation",
+  "description": "Building a Better Society Through Education, Social Welfare, and Community Development",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
